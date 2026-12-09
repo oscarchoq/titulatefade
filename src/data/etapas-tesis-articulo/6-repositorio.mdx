@@ -8,41 +8,64 @@ plantillas:
   - { nombre: "Anexo 3 – Formato de repositorio", archivo: "https://docs.google.com/document/d/1vkxd034t3HxRkqIz7m_6GFkGXM7ChVHm", formato: "DOCX" }
   - { nombre: "Anexo 20 – Página del jurado", archivo: "https://docs.google.com/document/d/1ljeWqdZ-yuAyXl2-5nD5fQ-uXdGRU2ux", formato: "DOCX" }
   - { nombre: "Anexo 32 – Declaración jurada de originalidad", archivo: "https://docs.google.com/document/d/1zI8DH3smq1MFLPv_tCnBsd6rB2oURn0j", formato: "DOCX" }
-  - { nombre: "Modelo de Tesis", archivo: "https://drive.google.com/file/d/1b3eIjFCiH3vrIb-kz3GAKfU9BY65Emq0/view?usp=drive_link", formato: "PDF" }
 ---
+import PagoEtapa from '../../components/proceso/PagoEtapa.astro';
 import FichaTramite from '../../components/proceso/FichaTramite.astro';
 import EnlaceReferencia from '../../components/proceso/EnlaceReferencia.astro';
 
 <p class="text-sm text-muted-foreground">Llegas a este paso <strong>tras haber sustentado</strong> tu tesis en formato de artículo; es el último tramo del proceso.</p>
 
-Ya sustentaste: ahora solo queda **depositar tu trabajo en el repositorio institucional**
-para que quede publicado y con ello cerrar tu titulación. En este paso no hay tasa que
-pagar; todo se resuelve preparando bien el expediente y enviándolo en un solo trámite.
+Ya sustentaste: ahora solo queda **depositar tu tesis en formato de artículo en el
+repositorio institucional** para que quede publicada y con ello cerrar tu titulación.
+El repositorio no tiene tasa propia; lo que pagas aquí es la tasa del **diploma de título
+profesional**, que se cobra en esta etapa, y envías el expediente en un solo trámite.
 
 ### Prepara
 
-Arma un solo **PDF N.° 1** que junte el **FUT** para la solicitud de repositorio —dirigido
-al Decanato, mira <EnlaceReferencia href="https://drive.google.com/file/d/1SZmTub3mNlJ4jlZwf5vN_66l6m4qybNk/view?usp=drive_link">cómo editar tu FUT</EnlaceReferencia>—, tus **formatos de
-repositorio** —el **Anexo 2** y el **Anexo 3** en su versión editable, ya llenados— y la
-**autorización firmada** en el formato de la **Directiva de Remisión de Trabajos de
-Investigación** para el Repositorio Institucional de la UPT. Digitalízalo todo junto en ese
-orden. Aparte, como **PDF N.° 2**, va tu **tesis en formato de artículo en PDF**.
+Reúne tres archivos. El **PDF N.° 1** reúne tu
+**FUT para solicitud de repositorio** —dirigido al Decanato, mira
+<EnlaceReferencia href="https://drive.google.com/file/d/1SZmTub3mNlJ4jlZwf5vN_66l6m4qybNk/view?usp=drive_link">cómo editar tu FUT</EnlaceReferencia>— y
+tu **grado de Bachiller (ambas caras)**, juntos en un solo archivo. El **PDF N.° 2** junta
+tus dos **formatos de repositorio**, el **Anexo 2** y el **Anexo 3** ya llenados,
+digitalizados en un único archivo; incluye la **autorización firmada** en el formato de
+la **Directiva de Remisión de Trabajos de Investigación** para el Repositorio
+Institucional de la UPT. El **PDF N.° 3** es tu **tesis en formato de artículo completa**.
 
-Antes de enviarlo, dedica un momento a revisar que tu trabajo esté bien ordenado: que siga
-el **modelo institucional**, que respete las **páginas preliminares**, que tenga el
-**índice correctamente ordenado**, que use el **formato APA 7** y que en conjunto tenga un
-**formato final limpio**. Es el último filtro antes de publicar.
+### Paga
+
+Con el expediente listo, paga la tasa del **diploma de título profesional** en la Pasarela
+de Pagos de la UPT para tener la **boleta electrónica** a la mano. Guarda la serie y el
+número del comprobante.
+
+<PagoEtapa pagos={[{ monto: "S/ 1,200.00", codigo: "15941", concepto: "Diploma de título profesional (pregrado)" }]} />
 
 ### Envía
 
-Con el expediente listo, registra **una única solicitud** por
-<EnlaceReferencia href="https://net.upt.edu.pe/tdv/weblogin/login.php">Mesa de Partes Virtual</EnlaceReferencia> y adjunta en el mismo envío el **PDF N.° 1** y el
-**PDF N.° 2**. Es un solo trámite con ambos archivos adjuntos.
+Con el expediente y la boleta listos, registra **una única solicitud** por
+<EnlaceReferencia href="https://net.upt.edu.pe/tdv/weblogin/login.php">Mesa de Partes Virtual</EnlaceReferencia>
+y adjunta en el mismo envío el **PDF N.° 1**, el **PDF N.° 2**, el **PDF N.° 3** y la
+**boleta electrónica** (serie y número de comprobante). Es un solo trámite con todos los
+archivos adjuntos.
 
 <FichaTramite
   destinatario="FADE – Decanato de la Facultad de Derecho y Cs. Políticas"
-  tipo="Otros varios"
-  asunto="Solicitud Repositorio" />
+  tipo="Quinta Fase (Automático) Título Profesional"
+  asunto="REPOSITORIO TITULO PROFESIONAL" />
+
+### También: la revisión presencial de tu tesis en formato de artículo
+
+Una vez envías la solicitud por Mesa de Partes, esta pasa por el Decanato y llega a la
+**Unidad de Investigación** —normalmente en unos **2 días**—. Cuando la veas ahí,
+**acércate** con tu **tesis en formato de artículo completa en Word** a la mano, de
+preferencia en un **USB**, para que el encargado la revise contigo. Coordina antes su
+disponibilidad al **(052) 427212 anexo 502**.
+
+En esa revisión se verifica que tu trabajo esté **listo para su depósito en el repositorio**:
+que el archivo esté completo, que los datos y formatos estén correctamente llenados y que
+la presentación final respete las **normas de la revista** y los **requisitos del
+repositorio institucional**. Repásalo con calma antes de acudir. Si hay observaciones
+sobre la preparación de los archivos para el depósito, el encargado te las indica en el
+momento para corregirlas; si no las hay, tu trámite continúa.
 
 ### Y ahora, ¿qué sigue?
 
